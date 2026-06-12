@@ -1,0 +1,71 @@
+body{
+    background-color: rgb(248, 224, 194);
+}
+h1{
+    font-size: 55px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: 600;
+}
+span{
+    color: rgb(199, 62, 62);
+}
+button{
+    margin-top: 6%;
+}
+p{
+    font-size: 19px;
+}
+nav{
+    border-bottom: 2px solid rgb(179, 73, 73);
+    height: 100px;
+    position: sticky;
+}
+.navbar-brand img{
+    height: 100px;
+    width: 100px;
+}
+.nav-item{
+    font-size: 20px;
+    font-weight: 600;
+}
+.custom-home-img
+{
+  margin-top: 9%;
+    max-width: 80%;
+    height: 330px;
+}
+.container{
+    margin-left: 8%;
+}
+h4{
+    margin-top: 18%;
+    align-items: center;
+    justify-content: center;
+}
+.custom-about-img{
+    width: 80%;
+    height: 300px;
+    object-fit: cover;
+}
+h3{
+    font-size: 46px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 600;
+}
+.ph{
+    color: goldenrod;
+
+}
+.pa{
+font-family: 'Open Sans', sans-serif;
+}
+
+.card{
+    background-color: #f8f1e7;  /* light warm cream color */
+    border: none;
+    border-radius: 15px;
+}
+.card img{
+    height: 300px;
+ 
+}
